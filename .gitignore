@@ -12,3 +12,6 @@ out/
 *.tar.gz
 __pycache__/
 .DS_Store
+tools/dataset/models/
+*.npy
+ds_*/

@@ -7,8 +7,10 @@ Fine-tune [F5-TTS](https://github.com/SWivid/F5-TTS) v1 Base on recordings of on
 
 This repo holds code only. Voice data, checkpoints and generated audio are git-ignored on purpose.
 
-## Free option: Kaggle
-No GPU to pay for: train in a free Kaggle notebook instead of steps 2-4 below. See [kaggle/README.md](kaggle/README.md).
+## Free options
+No GPU to pay for: train in a free notebook instead of steps 2-4 below.
+- **Google Colab:** `colab/voice_mapper_colab.ipynb` (dataset in Google Drive; instructions in its first cell)
+- **Kaggle:** see [kaggle/README.md](kaggle/README.md)
 
 ## What you need
 
@@ -113,7 +115,9 @@ config.env                  settings
 scripts/setup_gpu.sh        install F5-TTS on the GPU machine
 scripts/prepare_dataset.py  LJSpeech -> F5-TTS CSV (absolute paths, optional exclude list)
 scripts/runpod_all.sh       setup + train + export in one go (rented GPU)
-kaggle/                     free training in a Kaggle notebook
+colab/ kaggle/              free training in a Colab or Kaggle notebook
+tools/dataset/              how the voice dataset was built from raw recordings
+.claude/skills/my-voice-tts Claude skill: text or reel script -> voiceover in your voice
 scripts/train.sh            prepare + fine-tune
 scripts/export.sh           checkpoint -> self-contained model folder (.tar.gz)
 scripts/speak.py            generate speech with the exported model (offline)
